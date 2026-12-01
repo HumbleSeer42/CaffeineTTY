@@ -4,7 +4,7 @@
 https://github.com/user-attachments/assets/eb127d8e-181f-4f50-b349-55a777cfee04
 
 > [!NOTE]
-> This project is still a work in progress. Terminal functionality will be added soon.
+> This is still a work in progress. The actually "terminal" functionality will be added soon. Sorry if this has been kinda dormant.
 
 # Building and running
 Get the Git Repo:
