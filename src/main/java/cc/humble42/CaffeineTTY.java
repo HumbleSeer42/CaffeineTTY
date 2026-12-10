@@ -1,4 +1,4 @@
-package self.humbleseer;
+package cc.humble42;
 
 import javax.swing.JFrame;
 import javax.swing.SwingUtilities;

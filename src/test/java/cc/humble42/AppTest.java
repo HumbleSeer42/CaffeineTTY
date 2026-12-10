@@ -1,4 +1,4 @@
-package self.humbleseer;
+package cc.humble42;
 
 import junit.framework.Test;
 import junit.framework.TestCase;
