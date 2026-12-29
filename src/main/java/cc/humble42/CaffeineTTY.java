@@ -31,7 +31,7 @@ public class CaffeineTTY {
         window.setVisible(true);
     }
 
-    void main(String[] args) {
+    public static void main(String[] args) {
         // Schedule event dispatching thread job
         SwingUtilities.invokeLater(new Runnable() {
             public void run() {
