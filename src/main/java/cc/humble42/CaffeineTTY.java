@@ -26,12 +26,12 @@ public class CaffeineTTY {
         window.add(terminal);
     }
 
-    public void show() {
+    void show() {
         // Render UI
         window.setVisible(true);
     }
 
-    public static void main(String[] args) {
+    void main(String[] args) {
         // Schedule event dispatching thread job
         SwingUtilities.invokeLater(new Runnable() {
             public void run() {
