@@ -1,5 +1,7 @@
 package cc.humble42;
 
+import java.util.logging.Logger;
+
 import javax.swing.JFrame;
 import javax.swing.SwingUtilities;
 
@@ -10,6 +12,7 @@ import com.jediterm.terminal.ui.settings.DefaultSettingsProvider;
 public class CaffeineTTY {
     static JFrame window;
     static JediTermWidget terminal;
+    static Logger logger;
 
     CaffeineTTY(String[] args) {
         // Event dispatching and init here
@@ -32,9 +35,12 @@ public class CaffeineTTY {
     }
 
     public static void main(String[] args) {
+        logger = Logger.getLogger("ApplicationLogger");
+
         // Schedule event dispatching thread job
         SwingUtilities.invokeLater(new Runnable() {
             public void run() {
+                logger.info("Starting...");
                 new CaffeineTTY(args).show();
             }
         });
